@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "version": "1.2",
+  "source": "evanhumphry-fonts",
+  "commit": "abf7c2ab35c995f845a3e14eddc0a73b5aeac8f9",
+  "source_info": {
+    "id": "evanhumphry-fonts",
+    "name": "Evan Humphry Fonts",
+    "homepage": "https://github.com/evanhumphry/fonts",
+    "curated": false,
+    "file_urls": [
+      "https://raw.githubusercontent.com/{repo}/{ref}/{path}"
+    ]
+  },
+  "repo": "evanhumphry/fonts",
+  "ref": "abf7c2ab35c995f845a3e14eddc0a73b5aeac8f9",
+  "languages": [],
+  "scripts": [
+    {
+      "id": "Latn",
+      "name": "Latin"
+    }
+  ],
+  "families": [
+    {
+      "family": "Monkish",
+      "source": "evanhumphry-fonts",
+      "designer": "",
+      "categories": [
+        "SERIF"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_path": null,
+      "license_file": {
+        "path": "monkish/OFL.txt",
+        "size": 4389,
+        "sha256": "36edac341605f0eb9023225e00e4d3ca97a2ccf41a75e563b9fc3d2e3cac70d2"
+      },
+      "tags": [
+        "Serif/Slab"
+      ],
+      "copyright": "Copyright (c) 2026 The Monkish Project Authors (https://github.com/evanhumphry/fonts)",
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "monkish/Monkish-Bold.ttf",
+          "size": 87076,
+          "sha256": "17c8d49306bfa96f152ec3a45335bc9c986ca9e085957df7efaf1111c3926cce",
+          "style": "normal",
+          "weight": 700,
+          "axes": [],
+          "postscript": [
+            "Monkish-Bold"
+          ],
+          "sample_text": "The local record."
+        },
+        {
+          "path": "monkish/Monkish-Italic.ttf",
+          "size": 44052,
+          "sha256": "e00dc36adb84736fba163e77a9d67ab197fca7c4fe83577491b95b23befacd10",
+          "style": "italic",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Monkish-Italic"
+          ],
+          "sample_text": "The local record."
+        },
+        {
+          "path": "monkish/Monkish-Regular.ttf",
+          "size": 41796,
+          "sha256": "8a112766649c0208f954ea4ad488bd067c3660214f1484226ce4f64d8e3a2bc6",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Monkish-Regular"
+          ],
+          "sample_text": "The local record."
+        }
+      ]
+    }
+  ]
+}
